@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+outputs/sentiment.db
+*.DS_Store
+.vscode/
